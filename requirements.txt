@@ -1,0 +1,7 @@
+customtkinter>=5.2.0
+requests>=2.31.0
+pywin32>=306
+pygame>=2.5.0
+pytz>=2023.3
+Pillow>=10.0.0
+win10toast>=0.9
